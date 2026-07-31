@@ -22,6 +22,7 @@ A collection of awesome things regarding the upcoming Windows Terminal.
 
 #### Appearance
 - [Background, key bindings, color scheme](https://www.howtogeek.com/426346/how-to-customize-the-new-windows-terminal-app/)
+- [MatrixShader](https://github.com/matrixshader/matrix-shader) - GPU-powered Matrix rain shader with multi-window color presets, hotkeys, and live parameter TUI. Install: `irm matrixshader.com/install.ps1 | iex`
 
 #### Configuration
 - [Configuration](...)
